@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2018<br>📚 I'm currently learning AI related technologies!<br>🎯 Goals: Grow in my role and work on a product company!<br>🎲 Fun fact: I love to loose at videogames with my friends 😆</p>
+<p align="left">✨ Creating bugs since 2018<br>📚 I'm currently learning AI related technologies!<br>🎯 Goals: Grow in my role and work on a product company!<br>🎲 Fun fact: I love losing at video games with my friends 😆</p>
 
 ###
 
